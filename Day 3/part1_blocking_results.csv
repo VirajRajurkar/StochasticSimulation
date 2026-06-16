@@ -1,0 +1,2 @@
+Arrival process,Service distribution,Mean blocking fraction,CI lower,CI upper,Erlang B theoretical
+Poisson,Exponential,0.12237,0.11604952497058628,0.12869047502941372,0.1216610642529515

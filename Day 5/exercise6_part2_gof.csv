@@ -1,0 +1,4 @@
+Method,Chi-square statistic,p-value,Decision at 5%
+Direct MH,159.97374531270734,5.666229754349561e-10,Reject H0
+Coordinatewise MH,376.47767745429644,2.066978801651096e-45,Reject H0
+Gibbs sampling,57.827669864226,0.7239907329843412,Do not reject H0

@@ -1,5 +1,5 @@
 def main():
-    print("Hello from stochasticsimulation!")
+    print("Hello from StochasticSimulation!")
 
 
 if __name__ == "__main__":
